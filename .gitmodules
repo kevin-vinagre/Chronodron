@@ -1,0 +1,8 @@
+[submodule "documentation"]
+	path = documentation
+	url = git@github.com:kevin-documentation/Chronodron-documentation.git
+	branch = main
+[submodule "infra"]
+	path = infra
+	url = git@github.com:Kevin-DevOps-Terraform-CICD-DOCKER/Chronodron-infra.git
+	branch = main
