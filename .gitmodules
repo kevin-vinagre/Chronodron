@@ -6,3 +6,7 @@
 	path = infra
 	url = git@github.com:Kevin-DevOps-Terraform-CICD-DOCKER/Chronodron-infra.git
 	branch = main
+[submodule "services/webapp"]
+	path = services/webapp
+	url = git@github.com:Kevin-Apps-JAVA/Chronodron-webapp.git
+	branch = main
