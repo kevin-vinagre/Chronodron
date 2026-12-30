@@ -10,3 +10,7 @@
 	path = services/webapp
 	url = git@github.com:Kevin-Apps-JAVA/Chronodron-webapp.git
 	branch = main
+[submodule "services/webapp-configpanel"]
+	path = services/webapp-configpanel
+	url = git@github.com:Kevin-Apps-Angular/Chronodron-configPage.git
+	branch = main
